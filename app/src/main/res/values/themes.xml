@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Garagem" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFF6F5F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+    <color name="bg">#FFF6F5F2</color>
+    <color name="ic_bg">#FF1F2A33</color>
+</resources>
